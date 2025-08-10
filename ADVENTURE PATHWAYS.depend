@@ -1,0 +1,29 @@
+# depslib dependency file v1.0
+1754714115 source:c:\users\guru\documents\c program\adventure pathways\path1.c
+	<math.h>
+	<stdlib.h>
+	<string.h>
+	<stdio.h>
+	<ctype.h>
+
+1754714115 source:c:\users\guru\documents\c program\adventure pathways\path2.c
+	<math.h>
+	<stdlib.h>
+	<string.h>
+	<stdio.h>
+	<ctype.h>
+
+1754714115 source:c:\users\guru\documents\c program\adventure pathways\path3.c
+	<math.h>
+	<stdlib.h>
+	<string.h>
+	<stdio.h>
+	<ctype.h>
+
+1754714177 source:c:\users\guru\documents\c program\adventure pathways\main.c
+	<math.h>
+	<stdlib.h>
+	<string.h>
+	<stdio.h>
+	<ctype.h>
+
